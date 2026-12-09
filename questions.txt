@@ -1,0 +1,10 @@
+Quelle est l'unité de la capacité ?;Henry;Farad;Ohm;Tesla;2
+Quelle est l'unité de la résistance ?;Volt;Ampère;Ohm;Watt;3
+Quelle est l'unité de l'inductance ?;Henry;Farad;Hertz;Coulomb;1
+Quelle est l'unité de la fréquence ?;Watt;Hertz;Joule;Tesla;2
+Que signifie LED ?;Light Emitting Diode;Low Energy Display;Linear Electric Diode;Light Energy Driver;1
+Quelle loi relie la tension, le courant et la résistance ?;Loi de Newton;Loi d'Ohm;Loi de Faraday;Loi de Moore;2
+Combien de bits y a-t-il dans un octet ?;4;8;16;32;2
+Quelle est l'unité de la puissance ?;Joule;Newton;Watt;Pascal;3
+Quel composant laisse passer le courant dans un seul sens ?;Résistance;Condensateur;Diode;Bobine;3
+Que vaut le nombre binaire 101 en décimal ?;3;4;5;6;3

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quiz Infotronique</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>Quiz <span>Infotronique</span></h1>
+  <div id="bandeau" class="bandeau" role="alert" hidden>Connexion au serveur perdue, nouvelle tentative…</div>
+
+  <!-- Accueil -->
+  <section id="ecran-accueil" class="carte">
+    <label for="pseudo">Ton pseudo
+      <input id="pseudo" maxlength="20" autocomplete="off" placeholder="ex. Amine">
+    </label>
+    <div class="onglets">
+      <button type="button" id="onglet-creer" class="actif">Créer une partie</button>
+      <button type="button" id="onglet-rejoindre">Rejoindre</button>
+    </div>
+    <div id="form-creer">
+      <label for="nb">Nombre de questions <span id="nb-max" class="doux"></span>
+        <input id="nb" type="number" min="1" value="5" inputmode="numeric">
+      </label>
+      <button type="button" id="btn-creer" class="primaire">Créer la partie</button>
+    </div>
+    <div id="form-rejoindre" hidden>
+      <label for="code">Code de la partie
+        <input id="code" maxlength="4" inputmode="numeric" autocomplete="off" placeholder="4 chiffres">
+      </label>
+      <button type="button" id="btn-rejoindre" class="primaire">Rejoindre</button>
+    </div>
+    <p id="erreur" class="erreur" role="alert"></p>
+  </section>
+
+  <!-- Partie -->
+  <section id="ecran-jeu" hidden>
+    <div class="entete-partie">
+      <span>Code de la partie <span class="code" id="code-affiche"></span></span>
+      <span id="phase-label"></span>
+    </div>
+
+    <div id="zone-attente" class="carte" hidden>
+      <p id="texte-attente" class="doux" style="margin-top:0"></p>
+      <button type="button" id="btn-demarrer" class="primaire" hidden>Démarrer la partie</button>
+    </div>
+
+    <div id="zone-question" class="carte" hidden>
+      <div class="meta"><span id="num"></span><span class="chrono" id="chrono"></span></div>
+      <div class="barre"><div id="barre-remplie"></div></div>
+      <h2 id="texte"></h2>
+      <div id="choix"></div>
+      <p id="info-reponse" class="info" aria-live="polite"></p>
+    </div>
+
+    <div id="zone-fin" class="carte" hidden>
+      <h2 id="vainqueur" style="margin-top:0"></h2>
+      <button type="button" id="btn-rejouer" class="primaire">Retour à l'accueil</button>
+    </div>
+
+    <div class="carte">
+      <p class="titre-liste" id="titre-liste">Joueurs</p>
+      <ol class="classement" id="classement"></ol>
+    </div>
+  </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
